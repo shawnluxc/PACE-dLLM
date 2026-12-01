@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pace-dllm"
+version = "0.3.1"
+description = "PACE-dLLM and Fast-dLLM inference for LLaDA and Dream"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "LICENSES/Apache-2.0.txt"]
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "numpy>=1.24,<2",
+  "torch>=2.4,<2.12",
+  "transformers==4.49.0",
+]
+
+[project.scripts]
+pace-dllm = "pace_dllm.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
