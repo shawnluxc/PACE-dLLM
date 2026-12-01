@@ -41,3 +41,18 @@ print(model.generate("Explain why the sky is blue."))
 ## License
 
 PACE-dLLM is licensed under the [Apache License, Version 2.0](LICENSE). See the [third-party notices](THIRD_PARTY_NOTICES.md) for the upstream code and model terms.
+
+## Citation
+
+If you use PACE-dLLM in your research, please cite our [NeurIPS 2026 paper](https://arxiv.org/abs/2609.26249).
+
+```bibtex
+@inproceedings{lu2026pacedllm,
+  title     = {{PACE-dLLM}: Elastic Block Decoding via Confidence Cliff Estimation for Diffusion Language Models},
+  author    = {Lu, Xiaocheng and Guo, Shuhan and Ma, Ziyue and Zhang, Jie and
+               Liu, Jian and Guo, Jingcai and Che, Haoxuan and Guo, Song},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year      = {2026},
+  url       = {https://arxiv.org/abs/2609.26249}
+}
+```
